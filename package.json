@@ -1,0 +1,15 @@
+{
+    "name": "loves.motorcycles",
+    "type": "module",
+    "private": true,
+    "scripts": {
+        "test": "ava tests/*.test.js"
+    },
+    "ava": {
+        "failWithoutAssertions": false
+    },
+    "devDependencies": {
+        "ava": "^8.6.0",
+        "fs-extra": "^11.4.1"
+    }
+}
